@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Introduction to JavaScript</title>
+</head>
+
+<body>
+    <h1>Simple calculator in JavaScript</h1>
+    <p id="addition"></p>
+    <p id="subtraction"></p>
+    <p id="multiplication"></p>
+    <p id="division"></p>
+    <script>
+        //JS code goes here
+        var a = 14;
+        var b = 20;
+        //adding 2 numbers
+        var sum = a + b;
+        var diff = a - b;
+        var mult = a * b;
+        var div = a / b;
+        //displaying the answers
+        document.getElementById("addition").innerHTML = "The sum of 2 number is:" + sum;
+        document.getElementById("subtraction").innerHTML = "The difference of 2 number is:" + diff;
+        document.getElementById("multiplication").innerHTML = "The multiplication of 2 number is:" + mult;
+        document.getElementById("division").innerHTML = "The division of 2 number is:" + div;
+    </script>
+</body>
+
+</html>
